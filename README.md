@@ -1,46 +1,35 @@
-# Machine Learning Engineering Foundation
-**Architecting Production-Grade AI Systems**
+# DSMP Study Repository
 
-This repository is a rigorous, commit-by-commit documentation of my transition from core programming logic to advanced Machine Learning architecture. It tracks my execution through a 36-week intensive engineering curriculum, optimized for deep tech research and enterprise scalability. 
+My notes, practice work, notebooks, and projects from the Data Science Mentorship Program (DSMP). The repository is arranged by study week; each week folder contains its session material and exercises.
 
-## 📊 Velocity & Execution Tracker
-**Current Milestone:** Week 03 (Object-Oriented Architecture)
-**Execution Pace:** 2x Accelerated Track
-**Primary Objective:** Develop memory-efficient, mathematically grounded, and production-ready ML infrastructure.
+## Study progress
 
----
+| Week | Focus | Status |
+| --- | --- | --- |
+| [Week 1](WEEK_01/README.md) | Python fundamentals, control flow, strings, lists, and small projects | Complete |
+| [Week 2](WEEK_02/README.md) | Functions, collections, and an introduction to object-oriented programming | Complete |
+| [Week 3](WEEK_03/README.md) | Object-oriented programming, abstraction, and practice projects | Complete |
+| [Week 4](WEEK_04/README.md) | File handling, exceptions, recursion, namespaces, decorators, and supplementary GUI work | Complete |
 
-## 🏗️ System Architecture & Implementation Log
+The current GitHub organization pass covers the completed Week 1–4 material. The course syllabus is available in [`SYLLABUS `](SYLLABUS%20/).
 
-### Phase 1: Algorithmic Logic & Core Architecture (Weeks 1-4)
+## Repository layout
 
-**Week 1: Algorithmic Logic & Control Flow**[cite: 2]
-Focuses on strict data typing, algorithmic time complexity, and loop-based logic structures[cite: 2].
-*   **Implementations (`/WEEK_01`):** 
-    *   `mini_projects/smart_to_do.py` & `tip_calci.py`: Core logic implementations leveraging O(1) list operations.
-    *   `week1_projects/monster_arena.py`: State-based control flow execution.
-*   **Documentation:** Comprehensive notes on time complexity and string operations[cite: 2].
+```text
+DSMP1/
+├── WEEK_01/             # Python basics and projects
+├── WEEK_02/             # Functions, collections, and OOP introduction
+├── WEEK_03/             # OOP, abstraction, exercises, and projects
+├── WEEK_04/             # File handling, exceptions, recursion, and decorators
+├── INTERVIEW_QUES/      # Combined interview question resources
+├── PYTHON_PRACTICE/     # Combined Python practice and solutions
+└── notes/               # Reference notes
+```
 
-**Week 2: Advanced Data Structures & Functional Programming**[cite: 2]
-Focuses on mapping complex data relationships using hashed structures (Dictionaries/Sets) and modular programming via custom functions[cite: 2].
-*   **Implementations (`/WEEK_02`):**
-    *   `SESSION_06/task-management-system.py`: State and memory management using advanced data structures.
-    *   `week_2_projects/data_analyse.py`: Modular data processing scripts utilizing `*args`/`**kwargs`[cite: 2].
-    *   `SESSION_05/` & `SESSION_06/`: Implementations of higher-order functions, lambda expressions, and scope management[cite: 2].
+Within each week, session folders group the lesson notebooks, tasks, and related code. Shared practice resources are kept outside the weekly lesson folders when they cover multiple weeks.
 
-**Week 3: Object-Oriented Architecture (OOP)**[cite: 2]
-Focuses on building modular, scalable systems using Encapsulation, Aggregation, Inheritance, and Polymorphism[cite: 2].
-*   **Implementations (`/WEEK_03`):**
-    *   `Abstraction/Payment_Processor.py` & `Notification_Engine.py`: Engineered abstract base classes to decouple interface from implementation[cite: 2].
-    *   `oop_project/main.py`: Full-scale aggregation and object relationship mapping[cite: 2].
-    *   `SESSION_08` & `SESSION_09`: Scripts demonstrating method overriding, constructor logic, and the utilization of static variables/methods[cite: 2].
+## Working with the notebooks
 
----
+Open the `.ipynb` files in JupyterLab, Jupyter Notebook, or VS Code. Some exercises use data files stored beside the notebook or in a nearby `datasets` folder. Python scripts can be run with a compatible Python 3 installation; individual project dependencies may vary.
 
-## 🔬 Core Engineering Competencies Tested
-*   **Data Structures:** Lists, Tuples, Sets, Dictionaries (Memory mapping and retrieval speeds).
-*   **System Design:** OOP Paradigm, Polymorphic scaling, Abstract Base Classes.
-*   **Technical Readiness:** Dedicated `/INTERVIEW_QUES` directory containing algorithmic challenges and array-based problem-solving logs.
-
----
-*Targeting core ML roles. Follow the engineering journey on YouTube: [MLcodeChakra]*
+This is a personal learning archive. The notebooks and scripts document practice and may include unfinished exercises or exploratory work.
